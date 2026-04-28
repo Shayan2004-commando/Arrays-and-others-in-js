@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methods in Arrays in JavaScript</title>
+</head>
+<body>
+   <h2>Methods in Arrays in JavaScript</h2>
+   <h3>Pop() and Join()</h3>
+   <p> The Join() method joins all elements of an array into a string.</p>
+   <p> The Pop() method removes the last element from an array and returns that element. This method changes the length of the array.</p>
+
+   <p id ="Myfirstjoin"></p>
+   <p id="Myfirstpop"></p>
+   <p id="Mysecondpop"></p>
+
+   <script>
+    var rockets = [
+        "Saturn V",
+        "Artemis II",
+        "Starship",
+        "New Glenn",
+    ];
+
+    document.getElementById("Myfirstjoin").innerHTML = rockets.join(" ** ");
+    document.getElementById("Myfirstpop").innerHTML = rockets; rockets.pop();
+    document.getElementById("Mysecondpop").innerHTML = rockets;
+   </script>
+</body>
+</html>
